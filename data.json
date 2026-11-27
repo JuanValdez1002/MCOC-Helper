@@ -1,0 +1,147 @@
+[
+  {
+    "id": "abomination",
+    "name": "Abomination",
+    "class": "Science",
+    "released": "2014-11-03",
+    "spotlightUrl": "https://playcontestofchampions.com/news/champion-spotlight-abomination-immortal/",
+    "about": "When Russian spy Emil Blonsky exposed himself to gamma radiation, he was transformed forever into the monstrous Abomination! Bigger than the Hulk, the Abomination retains his cunning and intellect, but cannot return to his human form. Enormous, powerful, and angry, the Abomination is a fearsome foe, even to one as strong as the Hulk!",
+    "baseStats": {
+      "3Star": {
+        "health": 6730,
+        "attack": 521,
+        "piMaxSignature": 1606
+      },
+      "4Star": {
+        "health": 16876,
+        "attack": 1306,
+        "piMaxSignature": 4029
+      },
+      "5Star": {
+        "health": 33837,
+        "attack": 2617,
+        "piMaxSignature": 9212
+      },
+      "6Star": {
+        "rank": 4,
+        "level": 55,
+        "health": 49894,
+        "attack": 3859,
+        "piMaxSignature": 13560
+      }
+    },
+    "attributes": {
+      "survivability": 1.5,
+      "damage": 2,
+      "easeOfUse": 4,
+      "utility": 1.5,
+      "defenderStrength": 1.5
+    },
+    "attributeGuideUrl": "https://playcontestofchampions.com/news/champion-attributes/",
+    "mechanics": "Abomination has an easily accessible Poison ability once Awakened and can increase his damage considerably with certain synergy pairings. Build up damage with Fury and reduce opponent healing with Poison!",
+    "basicAbilities": [
+      "Poison Immunity",
+      "Fury",
+      "Poison"
+    ],
+    "strengths": [
+      "Poison Immunity",
+      "Strong on defense with a high Signature Ability Level",
+      "Strong synergy pairings"
+    ],
+    "weaknesses": [
+      "Relies on Poison for the crux of his damage",
+      "Limited tools against the modern Battlerealm"
+    ],
+    "abilities": {
+      "basedOn": {
+        "rank": 5,
+        "level": 65,
+        "rarity": "5-Star"
+      },
+      "alwaysActive": [
+        {
+          "description": "Whenever Abomination bleeds, his irradiated blood has a 95% chance to Poison the enemy.",
+          "effect": {
+            "type": "directDamage",
+            "damage": 1962.75,
+            "durationSeconds": 10
+          }
+        },
+        {
+          "description": "An enhanced immune system provides full immunity to the Poisons of the Battlerealm.",
+          "effect": {
+            "type": "poisonImmunity"
+          }
+        }
+      ],
+      "allAttacks": [
+        {
+          "description": "12% chance to gain a Fury Buff for 6 seconds.",
+          "effect": {
+            "type": "attackIncrease",
+            "amount": 1308.5,
+            "durationSeconds": 6
+          }
+        }
+      ],
+      "signatureAbility": {
+        "name": "Irradiate",
+        "alwaysActive": [
+          {
+            "description": "Contact with Abomination's gamma-irradiated body has a 25.03% chance to Poison the target.",
+            "effect": {
+              "type": "healthRecoveryReduction",
+              "reductionPercent": 30,
+              "directDamage": 2093.6,
+              "durationSeconds": 12
+            }
+          }
+        ]
+      }
+    },
+    "synergies": {
+      "enemies": {
+        "champions": [
+          {
+            "name": "Red Hulk",
+            "url": "https://playcontestofchampions.com/news/champion-spotlight-red-hulk/"
+          },
+          {
+            "name": "She-Hulk",
+            "url": "https://playcontestofchampions.com/news/champion-spotlight-she-hulk/"
+          }
+        ],
+        "bonus": "All Champions gain +155 Critical Rating"
+      },
+      "friends": {
+        "champions": [
+          {
+            "name": "Rhino",
+            "url": "https://playcontestofchampions.com/news/champion-spotlight-rhino/"
+          }
+        ],
+        "bonus": "All Champions gain +130 Armor Rating"
+      },
+      "nemesis": {
+        "champions": [
+          {
+            "name": "Hulk",
+            "url": "https://playcontestofchampions.com/news/champion-spotlight-hulk/"
+          }
+        ],
+        "bonus": "All Champions gain +5% Attack"
+      }
+    },
+    "recommendedMasteries": [
+      {
+        "name": "Double-Edge",
+        "description": "Abomination has a 95% chance to inflict Poison when he Bleeds. Starting a fight with a Bleed active can also Poison the opponent!"
+      },
+      {
+        "name": "Despair",
+        "description": "Each Debuff Abomination inflicts reduces healing and Regeneration rates. Coupled with his Poison, this can add to a noticeable reduction!"
+      }
+    ]
+  }
+]
